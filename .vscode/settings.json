@@ -1,0 +1,10 @@
+{
+  "files.associations": {
+    "globals.css": "tailwindcss",
+    "*.css": "tailwindcss"
+  },
+  "editor.quickSuggestions": {
+    "strings": true
+  },
+  "editor.inlineSuggest.enabled": true
+}
